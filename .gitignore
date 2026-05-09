@@ -1,0 +1,15 @@
+# Environment variables — never commit your API keys
+.env
+server/.env
+
+# macOS junk
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/

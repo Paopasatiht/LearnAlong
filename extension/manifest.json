@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "LearnAlong",
+  "version": "1.0",
+  "description": "Pause YouTube → get vocab explained in Thai",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://www.youtube.com/*", "http://localhost:8765/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["content_script.js"],
+    "css": ["styles.css"]
+  }],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}

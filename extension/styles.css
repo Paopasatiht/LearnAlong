@@ -1,0 +1,180 @@
+#learnalong-card {
+  position: fixed;
+  bottom: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 520px;
+  max-width: 90vw;
+  background: rgba(15, 20, 25, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 16px 18px;
+  z-index: 9999;
+  font-family: 'Sarabun', sans-serif;
+  color: #fafaf7;
+  display: none;
+  box-sizing: border-box;
+}
+
+.la-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.la-badge {
+  background: #f47920;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.la-close {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.la-subtitle {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+/* Vocab blocks */
+.la-word-block {
+  margin-bottom: 10px;
+}
+
+.la-word-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.la-word {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f47920;
+}
+
+.la-thai {
+  font-size: 13px;
+  color: #fafaf7;
+  background: rgba(244, 121, 32, 0.15);
+  border: 1px solid rgba(244, 121, 32, 0.4);
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+
+.la-definition {
+  font-size: 13px;
+  color: #bbb;
+  line-height: 1.5;
+  padding-left: 2px;
+}
+
+/* Divider */
+.la-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+  margin: 10px 0;
+}
+
+/* Explanation */
+.la-explanation {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* Speaking toggle */
+.la-speak-toggle {
+  font-size: 12px;
+  color: #f47920;
+  cursor: pointer;
+  user-select: none;
+  margin-bottom: 6px;
+}
+
+.la-speak-toggle:hover {
+  opacity: 0.8;
+}
+
+.la-speak-row {
+  margin-bottom: 8px;
+  padding-left: 8px;
+  border-left: 2px solid rgba(244, 121, 32, 0.4);
+}
+
+.la-speak-en {
+  font-size: 13px;
+  color: #fafaf7;
+  margin-bottom: 2px;
+}
+
+.la-speak-th {
+  font-size: 12px;
+  color: #888;
+}
+
+.la-loading {
+  font-size: 13px;
+  color: #888;
+  text-align: center;
+  padding: 8px 0;
+}
+
+/* Rapper mode */
+.la-rap-scheme {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.la-rap-label {
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.la-rap-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #9b59b6;
+  letter-spacing: 0.15em;
+}
+
+.la-rhyme-pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid;
+  background: transparent;
+}
+
+.la-rap-note {
+  font-size: 13px;
+  color: #bbb;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+.la-bar {
+  font-size: 13px;
+  color: #fafaf7;
+  font-style: italic;
+  padding: 6px 0 6px 10px;
+  border-left: 2px solid #9b59b6;
+  margin-bottom: 6px;
+}
